@@ -1,0 +1,14 @@
+{
+  "codigo": 1,
+  "nome": "0.1.0",
+  "partes": [
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.1.0/parte-1.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.1.0/parte-2.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.1.0/parte-3.bin"
+  ],
+  "tamanho": 115632286,
+  "sha256": "eeb6e84c0ddaa097625143f8c4038b47bde6a9e4f709f6d960d072adfdadfee5",
+  "novidades": [
+    "Primeira versão do Tupã Estelar, com atualização pelo próprio app"
+  ]
+}
