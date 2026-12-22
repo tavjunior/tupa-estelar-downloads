@@ -1,14 +1,21 @@
 {
-  "codigo": 1,
-  "nome": "0.1.0",
+  "codigo": 2,
+  "nome": "0.2.0",
   "partes": [
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.1.0/parte-1.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.1.0/parte-2.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.1.0/parte-3.bin"
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-1.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-2.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-3.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-4.bin"
   ],
-  "tamanho": 115632286,
-  "sha256": "eeb6e84c0ddaa097625143f8c4038b47bde6a9e4f709f6d960d072adfdadfee5",
+  "tamanho": 147586421,
+  "sha256": "0a8dfe5125c36956b407dd4464372687af169da2db3fca519321970df1066cf6",
   "novidades": [
-    "Primeira versão do Tupã Estelar, com atualização pelo próprio app"
+    "O 3D volta sozinho quando o Android desliga o motor, e o botão Voltar do celular funciona nas cenas",
+    "Ícone do app com o emblema inteiro",
+    "Céu de hoje: a Lua e os planetas desta noite na sua cidade",
+    "Aprender: 10 aulas com questões, glossário e busca",
+    "Planetas anões e luas de Júpiter e Saturno",
+    "Ferramentas: conversor, sua idade em outros planetas e comparador",
+    "Fotos de Gagarin, Laika e Savitskaya"
   ]
 }
