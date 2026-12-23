@@ -1,21 +1,25 @@
 {
-  "codigo": 2,
-  "nome": "0.2.0",
+  "codigo": 4,
+  "nome": "0.4.0",
   "partes": [
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-1.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-2.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-3.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.2.0/parte-4.bin"
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-1.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-2.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-3.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-4.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-5.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-6.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-7.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-8.bin"
   ],
-  "tamanho": 147586421,
-  "sha256": "0a8dfe5125c36956b407dd4464372687af169da2db3fca519321970df1066cf6",
+  "tamanho": 307686240,
+  "sha256": "c57ebb8a420e33cd670e10e80723763e05b697c410fafcd6351ad6b95b5fe69a",
   "novidades": [
-    "O 3D volta sozinho quando o Android desliga o motor, e o botão Voltar do celular funciona nas cenas",
-    "Ícone do app com o emblema inteiro",
-    "Céu de hoje: a Lua e os planetas desta noite na sua cidade",
-    "Aprender: 10 aulas com questões, glossário e busca",
-    "Planetas anões e luas de Júpiter e Saturno",
-    "Ferramentas: conversor, sua idade em outros planetas e comparador",
-    "Fotos de Gagarin, Laika e Savitskaya"
+    "Galáxias: 12 galáxias famosas em 3D",
+    "Modo de apresentação: um passeio narrado pelo Sistema Solar e por outros sistemas",
+    "Voz e legendas em todo o app, com volume, tamanho e cor",
+    "Asteroides, chuvas de meteoros, meteoritos, estrelas gigantes e 12 estrelas raras",
+    "Foguetes com pintura realista e mais fotos reais",
+    "Aponte o celular para o céu e veja as constelações e os satélites passando",
+    "Botões para mostrar ou esconder órbitas e nomes, e nada mais escondido nas simulações"
   ]
 }
