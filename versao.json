@@ -1,25 +1,23 @@
 {
-  "codigo": 4,
-  "nome": "0.4.0",
+  "codigo": 5,
+  "nome": "0.5.0",
   "partes": [
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-1.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-2.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-3.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-4.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-5.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-6.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-7.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.4.0/parte-8.bin"
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-1.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-2.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-3.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-4.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-5.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-6.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-7.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-8.bin"
   ],
-  "tamanho": 307686240,
-  "sha256": "c57ebb8a420e33cd670e10e80723763e05b697c410fafcd6351ad6b95b5fe69a",
+  "tamanho": 331196905,
+  "sha256": "976299a232579ef643e4d4dafedcb80ed586e2be82ef58e53f4990642452c30b",
   "novidades": [
-    "Galáxias: 12 galáxias famosas em 3D",
-    "Modo de apresentação: um passeio narrado pelo Sistema Solar e por outros sistemas",
-    "Voz e legendas em todo o app, com volume, tamanho e cor",
-    "Asteroides, chuvas de meteoros, meteoritos, estrelas gigantes e 12 estrelas raras",
-    "Foguetes com pintura realista e mais fotos reais",
-    "Aponte o celular para o céu e veja as constelações e os satélites passando",
-    "Botões para mostrar ou esconder órbitas e nomes, e nada mais escondido nas simulações"
+    "Satélites e sondas: 24 máquinas em 3D, com história e voz, e as duas Voyager lado a lado",
+    "Cinturão de Asteroides, Cinturão de Kuiper, heliosfera e Nuvem de Oort no Sistema Solar",
+    "Curiosidades com foto nos planetas, como o Monte Olimpo, em Marte",
+    "Apresentação do Sistema Solar com paradas novas e o tempo de duração",
+    "Naves, satélites e sondas com materiais mais realistas"
   ]
 }
