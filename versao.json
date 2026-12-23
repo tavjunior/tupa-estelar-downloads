@@ -1,23 +1,25 @@
 {
-  "codigo": 5,
-  "nome": "0.5.0",
+  "codigo": 6,
+  "nome": "0.6.0",
   "partes": [
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-1.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-2.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-3.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-4.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-5.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-6.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-7.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.5.0/parte-8.bin"
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-1.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-2.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-3.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-4.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-5.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-6.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-7.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-8.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-9.bin"
   ],
-  "tamanho": 331196905,
-  "sha256": "976299a232579ef643e4d4dafedcb80ed586e2be82ef58e53f4990642452c30b",
+  "tamanho": 355701373,
+  "sha256": "7f60c8cf92db8144a306074410c2179abe1ab94ab07f67fd52633762bf4d7b43",
   "novidades": [
-    "Satélites e sondas: 24 máquinas em 3D, com história e voz, e as duas Voyager lado a lado",
-    "Cinturão de Asteroides, Cinturão de Kuiper, heliosfera e Nuvem de Oort no Sistema Solar",
-    "Curiosidades com foto nos planetas, como o Monte Olimpo, em Marte",
-    "Apresentação do Sistema Solar com paradas novas e o tempo de duração",
-    "Naves, satélites e sondas com materiais mais realistas"
+    "Terra ao vivo: satélites e aviões em 3D sobre a sua cidade",
+    "Avisos de lançamentos e passagens da Starlink e da Estação Espacial",
+    "Sua cidade como ponto de partida do app",
+    "Fotos reais que aparecem enquanto a voz fala dos planetas e das luas",
+    "Transições novas entre as telas, com som que dá para desligar",
+    "Menus mais curtos e a câmera por trás do céu"
   ]
 }
