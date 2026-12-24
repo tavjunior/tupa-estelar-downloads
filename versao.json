@@ -1,25 +1,26 @@
 {
-  "codigo": 6,
-  "nome": "0.6.0",
+  "codigo": 7,
+  "nome": "0.7.0",
   "partes": [
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-1.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-2.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-3.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-4.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-5.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-6.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-7.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-8.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.6.0/parte-9.bin"
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-1.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-2.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-3.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-4.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-5.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-6.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-7.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-8.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-9.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.7.0/parte-10.bin"
   ],
-  "tamanho": 355701373,
-  "sha256": "7f60c8cf92db8144a306074410c2179abe1ab94ab07f67fd52633762bf4d7b43",
+  "tamanho": 409532756,
+  "sha256": "7aa81e146b144629efce3a9032986ebc60ee42ffef26be49bb7cb8258620dfcd",
   "novidades": [
-    "Terra ao vivo: satélites e aviões em 3D sobre a sua cidade",
-    "Avisos de lançamentos e passagens da Starlink e da Estação Espacial",
-    "Sua cidade como ponto de partida do app",
-    "Fotos reais que aparecem enquanto a voz fala dos planetas e das luas",
-    "Transições novas entre as telas, com som que dá para desligar",
-    "Menus mais curtos e a câmera por trás do céu"
+    "Foguetes peça por peça: abra o Vostok, o Saturno V e o N-1 e veja como cada parte funciona",
+    "Lua e eclipses: fases, tipos de lua, calendário e simulações em 3D",
+    "Observatórios e telescópios: 43 lugares, cada um com um pequeno documentário",
+    "Arquivos liberados: vídeos, imagens, livros e documentos sobre o espaço",
+    "Simulações da estrela cadente e da chuva de meteoros",
+    "Fotos na ficha dos satélites do céu"
   ]
 }
