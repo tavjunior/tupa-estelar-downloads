@@ -1,26 +1,27 @@
 {
-  "codigo": 9,
-  "nome": "0.9.0",
+  "codigo": 10,
+  "nome": "0.10.0",
   "partes": [
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-1.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-2.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-3.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-4.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-5.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-6.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-7.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-8.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-9.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-10.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-11.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-12.bin",
-    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.9.0/parte-13.bin"
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-1.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-2.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-3.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-4.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-5.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-6.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-7.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-8.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-9.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-10.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-11.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-12.bin",
+    "https://raw.githubusercontent.com/tavjunior/tupa-estelar-downloads/main/0.10.0/parte-13.bin"
   ],
-  "tamanho": 539407746,
-  "sha256": "33e830b3e8af52c73ed03a558a1a8d37bb693956d2812d3ebc8701042d00c96a",
+  "tamanho": 536003118,
+  "sha256": "bfe02942e1cbe3df56072a5553850ce6a205237ace8bd5b0591d9feb6702151f",
   "novidades": [
-    "Área técnica: 16 motores, 15 rovers e 10 trajes em 3D, com peças e narração",
-    "Dentro do capacete: flutue perto da Terra, da Lua, de Marte e de outros mundos",
-    "A história de Tupã em anime: toque no nome do aplicativo, na tela inicial"
+    "Termos de uso e política de privacidade, com aceite na primeira abertura",
+    "História de Tupã em desenho animado",
+    "Capacete do astronauta refeito",
+    "Atualizações mais rápidas"
   ]
 }
